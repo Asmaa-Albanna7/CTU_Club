@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery - CTU Club</title>
+<link href="css/part3_style.css" rel="stylesheet"/>
+<link href="css/unified.css" rel="stylesheet"/>
+</head>
+<body>
+<nav class="main-nav">
+<a class="nav-brand" href="index.html">BATU <span>CTU Club</span></a>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="index.html#about">About</a>
+<a href="events.html">Events</a>
+<a href="teams.html">Teams</a>
+<a class="active" href="gallery.html">Gallery</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact Us</a>
+</div>
+</nav>
+<header class="site-header unified-header"><div class="unified-inner"><a class="unified-brand" href="index.html"><img alt="CTU Club logo" src="assets/logo.png"/><span><b>CTU Club</b><small>Children’s Technological University</small></span></a><button aria-label="Open navigation" class="mobile-menu" type="button">☰</button><nav class="unified-nav"><a href="index.html">Home</a><a href="index.html#about">About Us</a><a href="index.html#news">News</a><a href="index.html#activities">Activities</a><a href="events.html">Events</a><a href="teams.html">Teams</a><a href="members.html">Members</a><a class="active" href="gallery.html">Gallery</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="join-us.html">Join Us</a></nav><button aria-label="Switch language" class="language-toggle" type="button">العربية</button></div></header>
+<main class="container">
+<div class="filter-buttons">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="coding">Coding</button>
+<button class="filter-btn" data-filter="robotics">Robotics</button>
+<button class="filter-btn" data-filter="campus">Campus</button>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item" data-category="coding">
+<img alt="Laptop Coding Session" src="images/img1.jpeg"/>
+<div class="overlay"><h3>Laptop Coding Session</h3></div>
+</div>
+<div class="gallery-item" data-category="coding">
+<img alt="Computer Lab Practice" src="images/img2.jpeg"/>
+<div class="overlay"><h3>Computer Lab Practice</h3></div>
+</div>
+<div class="gallery-item" data-category="coding">
+<img alt="Scratch Programming" src="images/img3.jpeg"/>
+<div class="overlay"><h3>Scratch Programming</h3></div>
+</div>
+<div class="gallery-item" data-category="robotics">
+<img alt="Arduino &amp; Electronics" src="images/img4.jpeg"/>
+<div class="overlay"><h3>Arduino &amp; Electronics</h3></div>
+</div>
+<div class="gallery-item" data-category="robotics">
+<img alt="Web Development Session" src="images/img5.jpeg"/>
+<div class="overlay"><h3>Web Development Session</h3></div>
+</div>
+<div class="gallery-item" data-category="campus">
+<img alt="Scratch Game Demo" src="images/img6.jpeg"/>
+<div class="overlay"><h3>Scratch Game Demo</h3></div>
+</div>
+<div class="gallery-item" data-category="campus">
+<img alt="Group Activities" src="images/img7.jpeg"/>
+<div class="overlay"><h3>Group Activities</h3></div>
+</div>
+</div>
+</main>
+<div class="lightbox" id="lightbox">
+<span class="close-btn">×</span>
+<img alt="Expanded view" class="lightbox-content" id="lightbox-img"/>
+<p id="lightbox-caption"></p>
+</div>
+<footer class="site-footer">
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="index.html#about">About</a>
+<a href="events.html">Events</a>
+<a href="gallery.html">Gallery</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact Us</a>
+</div>
+<p class="copyright">© 2026 Borg El Arab Technological University Club. All Rights Reserved.</p>
+</footer>
+<script src="js/part3_script.js"></script>
+<script src="js/unified.js"></script>
+</body>
+</html>
