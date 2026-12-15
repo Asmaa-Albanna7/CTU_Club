@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const t=document.getElementById("menuToggle"),n=document.getElementById("navLinks");if(t&&n)t.addEventListener("click",()=>{const o=n.classList.toggle("open");t.setAttribute("aria-expanded",String(o));});const y=document.getElementById("year");if(y)y.textContent=new Date().getFullYear();});
